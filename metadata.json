@@ -1,0 +1,6 @@
+{
+  "name": "FitLife Studio Pro",
+  "description": "Premium fitness and daily wellness application with customized routines, timers, meal planning, skin care, sleep tracking, and offline storage.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
